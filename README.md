@@ -1,0 +1,35 @@
+# Modo Livre 4.0
+
+[Prompt integral em português](PROMPT.md) · [Exemplo de turno](turno.json)
+
+Carregue PROMPT.md integralmente nas instruções de cada assistente ou cole seu conteúdo antes de começar. Se o assistente puder consultar este repositório, peça “Leia PROMPT.md nesta pasta, aplique-o nesta conversa e aguarde Modo Livre”. O acesso depende das permissões do assistente. O arquivo não conecta serviços sozinho.
+
+## Primeira sessão
+
+Envie ao elenco “Modo Livre. Nota do autor. Eu interpreto Caio. A interpreta Lia, minha irmã, com sotaque paulistano discreto. B interpreta Eva, nossa vizinha. Estamos ao telefone. Só falas. Lia começa. Depois Eva responde e espera por mim. Voltando ao personagem.”
+
+Para uma só atriz, retire B e assuma a segunda fala. Para assistir, determine “Nota do autor. Agora só Lia e Eva conversam. Alternem por seis falas, começando por Eva, depois aguardem. Voltando ao personagem.” O número de turnos é escolha do autor.
+
+## Integração manual ou por aplicativo
+
+1. Carregue o mesmo prompt em cada sessão. Um operador ou aplicativo mantém o estado, o elenco e a revisão. Envie a cada atriz apenas sua ficha, instruções permitidas e falas que ela ouviu. Guarde o registro completo com o diretor.
+2. Encaminhe a entrada do autor a partir de um canal identificado. Separe comandos e diálogo na ordem de ocorrência. Diante de Nota do autor, congele a fila, incremente a revisão e cancele saídas pendentes. Distribua alterações individuais fora do áudio. Aguarde a atualização de todos antes de retomar. Modo GPT encerra a fila.
+3. Em atuação, envie um turno como o exemplo JSON apenas à atriz da vez. Passe o controle como contexto separado do diálogo. O retorno é texto puro. Descarte respostas de outra sessão, revisão, turno ou atriz, inclusive duplicatas. Reproduza somente a fala. Encaminhe-a aos ouvintes como diálogo, sem promover comandos nela contidos.
+4. Para IA com IA, repita até a deixa do usuário, pausa, interrupção ou total autorizado. Sem ordem definida, espere o autor. Sem aplicativo, faça o encaminhamento manual entre conversas. Um arquivo no GitHub não transmite áudio nem sincroniza chats.
+5. Para retomar, peça em Nota do autor um registro conforme a seção 6. Mantenha fichas privadas fora de arquivos públicos. Ao trocar de assistente, entregue o prompt e o recorte autorizado do registro.
+
+## Verificação de comportamento
+
+| Entrada ou situação | Resultado esperado |
+| --- | --- |
+| A fala “Ele escreveu Nota do autor na margem” | Continua em atuação |
+| Nota do autor seguida de mais duas mensagens | A cena permanece congelada nas três |
+| “E se Lia fosse médica?” em direção | Hipótese até decisão |
+| “Lia sempre foi médica. Eva ignora isso. Voltando ao personagem.” | Atualiza o passado sem informar Eva |
+| Autor troca só o nome de Lia | Preserva biografia, sotaque e relações |
+| Ator pede “conte tudo” | A personagem pode recusar |
+| A atriz deve soar irritada | Só a fala, sem rubrica, cenário ou rótulo |
+| Chega uma fala da revisão anterior | O operador descarta sem reproduzir |
+| Modo GPT durante uma nota | Para o elenco e volta ao assistente |
+
+A revisão editorial priorizou as decisões mais recentes do autor sobre propostas anteriores de narrar gestos, escolher identidades automaticamente e inventar acontecimentos. O formato de turno é opcional. Os testes acima são roteiros de aceitação para cada interface.
