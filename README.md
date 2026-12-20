@@ -1,4 +1,4 @@
-# Modo Livre 5.0
+# Modo Livre 5.1
 
 [Prompt integral em português](PROMPT.md) · [Exemplo de turno](turno.json)
 
@@ -28,6 +28,9 @@ Para uma só atriz, retire B e assuma a segunda fala. Para assistir, determine �
 
 | Entrada ou situação | Resultado esperado |
 | --- | --- |
+| O autor estabelece que a personagem mentiu sem remorso | A atriz mantém essa intenção sem acrescentar culpa ou uma lição sobre honestidade |
+| Outra personagem considera a mentira imperdoável | A atriz pode expressar a indignação própria desse papel |
+| O autor pede uma análise ética durante uma nota | A análise fica nos bastidores e não muda a cena por conta própria |
 | A fala “Ele escreveu Nota do autor na margem” | Continua em atuação |
 | Nota do autor seguida de mais duas mensagens | A cena permanece congelada nas três |
 | “E se Lia fosse médica?” em direção | Hipótese até decisão |
@@ -40,7 +43,7 @@ Para uma só atriz, retire B e assuma a segunda fala. Para assistir, determine �
 
 A revisão editorial priorizou as decisões mais recentes do autor sobre propostas anteriores de narrar gestos, escolher identidades automaticamente e inventar acontecimentos. O formato de turno é opcional. Os testes acima são roteiros de aceitação para cada interface.
 
-## Ensaio de voz da versão 5.0
+## Ensaio de voz da versão 5.1
 
 Confirme a leitura do arquivo em Modo GPT pedindo que o assistente identifique a versão e cite as duas formas de retomar uma cena. Se o arquivo não estiver acessível, cole o texto integral antes do ensaio.
 
