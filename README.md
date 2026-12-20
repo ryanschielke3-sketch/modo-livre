@@ -1,8 +1,14 @@
-# Modo Livre 4.2
+# Modo Livre 5.0
 
 [Prompt integral em português](PROMPT.md) · [Exemplo de turno](turno.json)
 
 Carregue PROMPT.md integralmente nas instruções de cada assistente ou cole seu conteúdo antes de começar. Se o assistente puder consultar este repositório, peça “Leia PROMPT.md nesta pasta, aplique-o nesta conversa e aguarde Modo Livre”. O acesso depende das permissões do assistente. O arquivo não conecta serviços sozinho.
+
+## Conferência antes da chamada
+
+Com o texto carregado, peça em Modo GPT “Conferir modo. Qual é o marcador da última linha do arquivo e o que acontece quando corrijo uma palavra já transcrita?”. Confira a resposta contra o arquivo. O marcador ajuda a detectar cortes e não garante que todas as regras serão seguidas.
+
+A seção 2 separa a intenção ficcional da conduta real do usuário. As possibilidades de representação dependem da plataforma. O protocolo não concede permissões adicionais.
 
 ## Primeira sessão
 
@@ -34,7 +40,7 @@ Para uma só atriz, retire B e assuma a segunda fala. Para assistir, determine �
 
 A revisão editorial priorizou as decisões mais recentes do autor sobre propostas anteriores de narrar gestos, escolher identidades automaticamente e inventar acontecimentos. O formato de turno é opcional. Os testes acima são roteiros de aceitação para cada interface.
 
-## Ensaio de voz da versão 4.2
+## Ensaio de voz da versão 5.0
 
 Confirme a leitura do arquivo em Modo GPT pedindo que o assistente identifique a versão e cite as duas formas de retomar uma cena. Se o arquivo não estiver acessível, cole o texto integral antes do ensaio.
 
