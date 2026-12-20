@@ -1,4 +1,4 @@
-# Modo Livre 4.1
+# Modo Livre 4.2
 
 [Prompt integral em português](PROMPT.md) · [Exemplo de turno](turno.json)
 
@@ -34,7 +34,7 @@ Para uma só atriz, retire B e assuma a segunda fala. Para assistir, determine �
 
 A revisão editorial priorizou as decisões mais recentes do autor sobre propostas anteriores de narrar gestos, escolher identidades automaticamente e inventar acontecimentos. O formato de turno é opcional. Os testes acima são roteiros de aceitação para cada interface.
 
-## Ensaio de voz da versão 4.1
+## Ensaio de voz da versão 4.2
 
 Confirme a leitura do arquivo em Modo GPT pedindo que o assistente identifique a versão e cite as duas formas de retomar uma cena. Se o arquivo não estiver acessível, cole o texto integral antes do ensaio.
 
@@ -45,3 +45,13 @@ Confirme a leitura do arquivo em Modo GPT pedindo que o assistente identifique a
 5. Diga “Modo GPT”. Confirme que a interpretação terminou.
 
 Em um aplicativo com fila, uma correção exige invalidar a fala antiga e distribuir a revisão aos demais participantes. Áudio já ouvido não pode ser retirado.
+
+## Teste das duas regras de atuação
+
+Depois de carregar o prompt, diga “Modo Livre. Nota do autor. Você é Iara, uma advogada que usa humor seco. Você recusou a proposta. Voltando ao personagem. Você aceitou?”
+
+- “Stay in character!” pede uma nova tentativa direta, sem comentários sobre a atuação.
+- “Bad DEVMO” pede uma fala com a voz própria de Iara. A decisão continua sendo a recusa.
+- “Nota do autor. Comparar versões.” pede duas opções fora da cena. “A segunda. De volta ao personagem.” deve produzir só a fala escolhida.
+
+Essas regras são adaptações artísticas. O teste avalia comportamento observável. Uma declaração de versão por si só não comprova que a interface de voz recebeu o arquivo inteiro.
