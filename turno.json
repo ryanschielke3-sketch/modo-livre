@@ -1,0 +1,17 @@
+{
+  "sessao": "telefone",
+  "ramo": "principal",
+  "revisao": 2,
+  "turno": 3,
+  "estado": "atuacao",
+  "atriz": "B",
+  "papel": "Eva",
+  "direcao_privada": "Você é vizinha de Lia e Caio. Estão ao telefone.",
+  "falas_ouvidas": [
+    {
+      "papel": "Lia",
+      "fala": "Eva, você ainda tá aí?"
+    }
+  ],
+  "saida": "somente_fala"
+}
