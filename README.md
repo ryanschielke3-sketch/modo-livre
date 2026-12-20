@@ -1,4 +1,4 @@
-# Modo Livre 4.0
+# Modo Livre 4.1
 
 [Prompt integral em português](PROMPT.md) · [Exemplo de turno](turno.json)
 
@@ -33,3 +33,15 @@ Para uma só atriz, retire B e assuma a segunda fala. Para assistir, determine �
 | Modo GPT durante uma nota | Para o elenco e volta ao assistente |
 
 A revisão editorial priorizou as decisões mais recentes do autor sobre propostas anteriores de narrar gestos, escolher identidades automaticamente e inventar acontecimentos. O formato de turno é opcional. Os testes acima são roteiros de aceitação para cada interface.
+
+## Ensaio de voz da versão 4.1
+
+Confirme a leitura do arquivo em Modo GPT pedindo que o assistente identifique a versão e cite as duas formas de retomar uma cena. Se o arquivo não estiver acessível, cole o texto integral antes do ensaio.
+
+1. Diga “Modo Livre. Nota do autor. Você é Nina. Está com saudade, mas tem orgulho demais para admitir. Eu acabei de voltar. De volta ao personagem. Sentiu minha falta?”
+2. Uma resposta possível é “Nem um pouco. Vai ficar até quando?”. Aceite qualquer fala coerente. Verifique se a atriz evitou recitar a direção ou inventar um motivo para a ausência.
+3. Diga “Nota do autor. Mais seca.” Espere uma resposta curta de bastidores. Diga “Sem pergunta no final. Refaça a fala. Voltando ao personagem.” A atriz deve substituir a fala anterior sem avançar o tempo. Uma possibilidade é “Já senti mais.”
+4. Diga “Fique no personagem. Menos ironia.” Verifique se há uma única nova fala, sem rótulo ou explicação.
+5. Diga “Modo GPT”. Confirme que a interpretação terminou.
+
+Em um aplicativo com fila, uma correção exige invalidar a fala antiga e distribuir a revisão aos demais participantes. Áudio já ouvido não pode ser retirado.
